@@ -1,0 +1,49 @@
+extends: default
+configuration:
+  pageTitle: 数学知识库
+  pageTitleSuffix: " · Aheiw"
+  locale: zh-CN
+  baseUrl: aheiw.github.io/math-notes
+  analytics: null
+  fonts:
+    enabled: false
+  theme:
+    fontOrigin: local
+    typography:
+      header: Microsoft YaHei
+      body: Microsoft YaHei
+      code: Consolas
+    colors:
+      lightMode:
+        light: "#fafaf8"
+        lightgray: "#e2e5e3"
+        gray: "#6e7a78"
+        darkgray: "#333d3b"
+        dark: "#182220"
+        secondary: "#1e5f74"
+        tertiary: "#2d7d6f"
+        highlight: rgba(30, 95, 116, 0.10)
+        textHighlight: "#fef08a"
+      darkMode:
+        light: "#151a1b"
+        lightgray: "#2c3638"
+        gray: "#95a3a1"
+        darkgray: "#d2dcd9"
+        dark: "#eef4f2"
+        secondary: "#67b7d1"
+        tertiary: "#73c2b0"
+        highlight: rgba(103, 183, 209, 0.14)
+        textHighlight: "#5c4d1a"
+plugins:
+  - source: "@quartz-community/cname"
+    enabled: false
+  - source: "@quartz-community/content-meta"
+    enabled: false
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  - source: "@quartz-community/og-image"
+    enabled: false
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/Aheiw/math-notes

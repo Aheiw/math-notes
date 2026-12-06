@@ -1,0 +1,107 @@
+@use "./variables.scss" as *;
+
+// put your custom CSS here!
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+article { line-height: 1.85; }
+article h2 { margin-top: 2.25rem; }
+article img { border-radius: 8px; }
+table { font-size: 0.94rem; }
+th { background: var(--highlight); }
+
+.chem-study-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.chem-study-btn {
+  appearance: none;
+  border: 1px solid var(--lightgray);
+  background: var(--highlight);
+  color: var(--secondary);
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 0.35rem 0.85rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+
+  &:hover {
+    border-color: var(--secondary);
+  }
+
+  &[aria-pressed="true"] {
+    background: var(--secondary);
+    color: var(--light);
+    border-color: var(--secondary);
+  }
+}
+
+.chem-edge-toggle {
+  position: fixed;
+  top: 50%;
+  z-index: 90;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  border-radius: 999px;
+  background: var(--light);
+  color: var(--secondary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    background: var(--highlight);
+    border-color: var(--secondary);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  }
+}
+
+@media (min-width: 800px) {
+  html[data-left-collapsed="true"] .page > #quartz-body {
+    & .sidebar.left {
+      display: none !important;
+    }
+
+    & .center {
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+    }
+  }
+}
+
+@media (min-width: 800px) and (max-width: 1200px) {
+  html[data-left-collapsed="true"] .page > #quartz-body {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas:
+      "grid-header"
+      "grid-center"
+      "grid-sidebar-right"
+      "grid-footer" !important;
+  }
+}
+
+@media (min-width: 1201px) {
+  html[data-left-collapsed="true"] .page > #quartz-body {
+    grid-template-columns: minmax(0, 1fr) 320px !important;
+    grid-template-areas:
+      "grid-header grid-sidebar-right"
+      "grid-center grid-sidebar-right"
+      "grid-footer grid-sidebar-right" !important;
+  }
+}
+
+@media (max-width: 799px) {
+  article { font-size: 16px; }
+  table { font-size: 0.88rem; }
+  .chem-edge-toggle { display: none !important; }
+}

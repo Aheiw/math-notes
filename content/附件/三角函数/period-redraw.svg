@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="308" viewBox="0 0 470 308" role="img" aria-labelledby="title desc">
+  <title id="title">由图求解：三角函数图像</title>
+  <desc id="desc">曲线从纵轴上的 1 向上经过最高点 2，再下降到最低点 −2，随后上升，右侧标有 11π/12。</desc>
+  <defs>
+    <marker id="axis-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#55667c"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="468" height="306" rx="10" fill="#fff" stroke="#d4dde8"/>
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#8796a9" stroke-width="1.3" stroke-dasharray="4 4">
+      <path d="M85 52H142 M85 268H313"/>
+    </g>
+    <g stroke="#55667c" stroke-width="1.65">
+      <path d="M24 160H448" marker-end="url(#axis-arrow)"/>
+      <path d="M85 287V21" marker-end="url(#axis-arrow)"/>
+      <path d="M80 52H85 M80 106H85 M80 268H85"/>
+    </g>
+    <path d="M37 197.869 C43.5 185.791 50 172.897 56.5 160 C66 141.15 75.5 122.324 85 106 C94.5 89.676 104 75.894 113.5 66.469 C123 57.044 132.5 52 142 52 C151.5 52 161 57.044 170.5 66.469 C180 75.894 189.5 89.676 199 106 C208.5 122.324 218 141.15 227.5 160 C237 178.85 246.5 197.676 256 214 C265.5 230.324 275 244.106 284.5 253.531 C294 262.956 303.5 268 313 268 C322.5 268 332 262.956 341.5 253.531 C351 244.106 360.5 230.324 370 214 C379.5 197.676 389 178.85 398.5 160 C407 143.135 415.5 126.283 424 111.234" stroke="#255eb3" stroke-width="2.9" stroke-linejoin="round"/>
+    <path d="M347 124H410" stroke="#243247" stroke-width="1.25"/>
+  </g>
+  <g fill="#243247" font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="22">
+    <g text-anchor="end">
+      <text x="74" y="59">2</text>
+      <text x="74" y="113">1</text>
+      <text x="74" y="275">−2</text>
+    </g>
+    <g font-style="italic">
+      <text x="97" y="34">y</text>
+      <text x="98" y="184">O</text>
+      <text x="439" y="184">x</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="378.5" y="116">11π</text>
+      <text x="378.5" y="146">12</text>
+    </g>
+  </g>
+</svg>
