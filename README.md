@@ -1,13 +1,13 @@
-# 生物知识库
+# 数学知识库
 
-由个人生物笔记生成的公开阅读网站，基于 Quartz 和 GitHub Pages。
-目前包含必修一「分子与细胞」和选修三「生物技术与工程」。
+由个人数学笔记生成的公开阅读网站，基于 Quartz 和 GitHub Pages。
+目前包含三角函数、解三角形、圆锥曲线、导数、数列与 Gosper 裂项笔记。
 网站提供全文搜索、反向链接、关系图、公式、流程图和白板。
 
 ## 内容与更新
 
-Obsidian 中的生物目录是内容主本，`content/` 是发布副本。
-导出脚本只读取生物目录，复制配图，保留知识链接，并把现有 Dataview 查询转成普通表格。
+Obsidian 中的数学目录是内容主本，`content/` 是发布副本。
+导出脚本只读取数学目录，复制配图，保留知识链接，并把现有 Dataview 查询转成普通表格。
 表格随每次导出重新生成；网站不运行 Obsidian 插件。
 
 本机更新：
@@ -22,7 +22,7 @@ Obsidian 中的生物目录是内容主本，`content/` 是发布副本。
 python -m pip install PyYAML
 npm ci
 npx quartz plugin install
-./tools/publish.ps1 -Source "你的生物笔记目录"
+./tools/publish.ps1 -Source "你的数学笔记目录"
 ```
 
 推送到 `main` 后，GitHub Actions 构建并部署网站。
@@ -32,7 +32,7 @@ npx quartz plugin install
 ## 开发与检查
 
 ```powershell
-python tools/export_notes.py --source "你的生物笔记目录"
+python tools/export_notes.py --source "你的数学笔记目录"
 npx quartz build
 python tools/check_site.py
 npx quartz build --serve
